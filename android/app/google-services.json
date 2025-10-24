@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "966952350411",
+    "project_id": "mynewsapp-79f65",
+    "storage_bucket": "mynewsapp-79f65.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966952350411:android:4fedac6d73d8619e76614e",
+        "android_client_info": {
+          "package_name": "com.harshal.mynewsapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "966952350411-cjqmm7ufi1qpv1ig4hndr6spjgf66liq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.harshal.mynewsapp",
+            "certificate_hash": "2f1677f6f026b9a83c0baee04845957d3910e660"
+          }
+        },
+        {
+          "client_id": "966952350411-6qlah5d4lk4c76jj5ecin8mihidg2onc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlaXZbaSMse7FxE-WuB-HhSzKScfKj_BQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "966952350411-6qlah5d4lk4c76jj5ecin8mihidg2onc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
